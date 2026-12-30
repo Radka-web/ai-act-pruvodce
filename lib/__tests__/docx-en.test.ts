@@ -58,7 +58,7 @@ describe("anglické DOCX (EU Edition)", () => {
     for (const [jmeno, r] of Object.entries(rozbalene)) {
       expect(r.headerXml, jmeno).toContain("AI ACT, WITHOUT THE PANIC");
       expect(r.headerXml, jmeno).toContain("CZECH SME UNION");
-      expect(r.footerXml, jmeno).toContain("Legal status as of 5 September 2026");
+      expect(r.footerXml, jmeno).toContain("Legal status as of 30 December 2026");
       expect(r.footerXml, jmeno).toContain("Informative template, not legal advice");
       expect(r.footerXml, jmeno).toMatch(/Page .*NUMPAGES/s);
     }

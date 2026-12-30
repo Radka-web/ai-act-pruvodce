@@ -13,7 +13,7 @@ import type { ToolCategory } from "@/content/katalog";
  * general-purpose AI model (GPAI model), deep fake.
  */
 
-const EURLEX_AIACT_EN = "https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=en";
+const EURLEX_AIACT_EN = "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng";
 const EURLEX_OMNIBUS_EN =
   "https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=en";
 const EURLEX_GDPR_EN = "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=en";
@@ -93,8 +93,8 @@ export const EN_POVINNOSTI: Record<string, PolozkaTextyEn> = {
       "a deep fake) the law requires no visible label - machine-readable marking is the tool " +
       "provider’s duty.",
     coUdelat: [
-      "If you publish AI texts on matters of public interest (news, public information): either label them visibly, or ensure real human review plus editorial responsibility (a language check alone is not enough under the Commission's final guidelines).",
-      "Place the label visibly at the start of the text (for example next to the headline or above the first paragraph) so that readers see it no later than their first exposure; a mention only at the end of the text, in the website footer or in the terms of use is not enough (Article 50(5); Commission guidelines on Article 50 of 20 July 2026, points 141 to 143).",
+      "If you publish AI texts on matters of public interest (news, public information): either label them visibly, or ensure real human review plus editorial responsibility (a language check alone is not enough under the Commission's Article 50 guidelines, point 135).",
+      "Place the label visibly at the start of the text (for example next to the headline or above the first paragraph) so that readers see it no later than their first exposure (Article 50(5)). The Commission guidelines on Article 50 (OJ C/2026/6005 of 12 November 2026, points 142 and 143) give the start of the text as an example and treat a mention only in the terms of use as insufficient, so do not rely on the end of the text or the website footer.",
       "For ordinary marketing the obligation typically does not apply; human review before publishing is still worth having for quality and accountability.",
       "Voluntarily labelling AI content is fair to your customers and builds trust; the EU offers uniform icons for it (code of practice, June 2026).",
     ],
@@ -111,8 +111,9 @@ export const EN_POVINNOSTI: Record<string, PolozkaTextyEn> = {
       "Attach a visible notice to every such piece of content (we generate the text for you).",
       "Consider machine-readable marking / the EU icons under the code of practice for labelling AI content.",
       "For content showing real people, also check personality rights, data protection and copyright (a suitable legal basis - typically consent) and the purpose of use.",
+      "Mind the prohibition: since 2 December 2026 it has been prohibited to use AI to create or manipulate realistic intimate content of an identifiable person without that person’s explicit consent, or child sexual abuse material (Article 5(1)(ba) and (bb)). Prohibitions under other laws remain unaffected. A label does not change the prohibition.",
     ],
-    pravniZaklad: "First subparagraph of Article 50(4) of Regulation (EU) 2024/1689",
+    pravniZaklad: "First subparagraph of Article 50(4) of Regulation (EU) 2024/1689; related prohibition: Article 5(1)(ba) and (bb)",
     zdrojUrl: EURLEX_AIACT_EN,
   },
   "informovani-biometrie": {
@@ -127,8 +128,9 @@ export const EN_POVINNOSTI: Record<string, PolozkaTextyEn> = {
       "Do a GDPR assessment: biometric data processed to uniquely identify a person is a special category of data - check your legal basis and a possible DPIA.",
       "CAUTION: biometric categorisation inferring race, political opinions, religion or sexual orientation is prohibited (Article 5(1)(g)).",
       "Consider whether the system’s benefit is worth the compliance cost - a simpler route often exists.",
+      "Emotion recognition and biometric categorisation by sensitive attributes that are not prohibited are, as a rule, high-risk systems (Annex III, point 1(b) and (c); exception in Article 6(3)); those rules apply from 2 December 2027. The Article 5 prohibitions already apply.",
     ],
-    pravniZaklad: "Article 50(3) of Regulation (EU) 2024/1689",
+    pravniZaklad: "Article 50(3) of Regulation (EU) 2024/1689; related: Annex III, point 1(b) and (c)",
     zdrojUrl: EURLEX_AIACT_EN,
   },
   "hr-nabor-highrisk": {
@@ -215,23 +217,23 @@ export const EN_POVINNOSTI: Record<string, PolozkaTextyEn> = {
       "CAUTION: this guide is NOT a complete assessment of provider obligations - it covers selected transparency duties only. Before placing an AI system on the market or putting it into service, a separate assessment under Articles 16–25 is needed; for a general-purpose AI model (GPAI model), before placing on the market, also under Articles 51–55.",
       "Verify your product’s classification: ordinary system × generative AI × general-purpose AI model (GPAI model) × high-risk (Annex III plus Article 6(3)).",
       "Introduce machine-readable marking of outputs (watermarking) - the EU code of practice on labelling AI content (June 2026) is the reference.",
-      "For synthetic-content systems placed on the market before 2 August 2026, complete compliance with Article 50(2) by 2 December 2026 at the latest.",
+      "If you are the provider of a synthetic-content system placed on the market before 2 August 2026: the transition period for Article 50(2) ended on 2 December 2026. If machine-readable marking is still missing and no Article 50(2) exception applies to you, add it without delay. For third-party tools, marking is their provider’s obligation.",
       "As a provider, get professional advice - we are happy to help.",
     ],
     pravniZaklad: "Article 50(1) and (2) of Regulation (EU) 2024/1689; context: Articles 16–25 and 51–55",
     zdrojUrl: EURLEX_AIACT_EN,
     poznamka:
-      "Importers and distributors of AI systems have their own obligations too (Articles 23–24), and whoever rebrands or substantially modifies someone else’s system may become its provider (Article 25). The 2 December 2026 transition for older systems is in Article 111(4), as amended by Regulation (EU) 2026/1744.",
+      "Importers and distributors of AI systems have their own obligations too (Articles 23–24), and whoever rebrands or substantially modifies someone else’s system may become its provider (Article 25). The transition period to 2 December 2026 for older systems was set by Article 111(4), as amended by Regulation (EU) 2026/1744.",
   },
   "mytus-pokuty": {
-    nazev: "“Ruinous fines are coming for you in August”",
+    nazev: "“Ruinous fines are coming for you”",
     shrnuti: "A sales scare - the reality is calmer.",
     coUdelat: ["Calmly take the basic steps from this report - that is all."],
     pravniZaklad: "Article 99(4) and (6) of Regulation (EU) 2024/1689",
     zdrojUrl: EURLEX_AIACT_EN,
     mytusDuvod:
       "The fine ceilings are high (up to EUR 15 million / 3% of turnover for transparency), but for small and medium-sized enterprises the LOWER of the two values applies by law, and authorities must expressly consider SME interests (Article 99(1) and (6)). " +
-      "Enforcement runs through national authorities, and several member states are still completing their national set-up. The best prevention is a calm, timely response based on this report.",
+      "Enforcement runs through national authorities, and several member states are still completing their national set-up. The obligations already in application apply directly regardless. The best prevention is a calm, timely response based on this report.",
   },
   "mytus-zakaz-ai": {
     nazev: "“The AI Act will ban you from using ChatGPT”",
@@ -253,7 +255,7 @@ export const EN_POZNAMKY_SEKTOR: Record<string, string> = {
   eshop:
     "E-commerce: the most common obligations are the chatbot (it must disclose it is AI) and AI content. Recommender systems and personalisation are fine - the boundary is manipulative practices exploiting vulnerabilities (Article 5).",
   vyroba:
-    "Manufacturing: AI in safety components of machinery falls under Annex I (after the delay, from 8/2028) and is primarily the machine manufacturer’s issue. Office and operational AI only needs the basic rules in this report.",
+    "Manufacturing: AI in safety components of machinery is primarily the machine manufacturer’s issue. Since the amendment by Regulation (EU) 2026/1744, machinery sits in Annex I, Section B: for high-risk AI in machinery, essentially only Article 6(1), Article 60a and Articles 102 to 112 of the AI Act apply (Article 2(2)). The Commission is to add the requirements for it to the Machinery Regulation (EU) 2023/1230 so that they start to apply by 2 August 2028. Office and operational AI only needs the basic rules in this report.",
   sluzby:
     "Services and consulting: in practice you will mainly meet transparency for chatbots and published content (Article 50) and AI literacy for your team (Article 4). Telling clients where you use AI builds trust.",
   jine: "",

@@ -1,7 +1,7 @@
 /** Právní stav, ke kterému je obsah ověřen. Aktualizovat při KAŽDÉ obsahové změně. */
-export const PRAVNI_STAV_KE_DNI = "2026-09-05";
+export const PRAVNI_STAV_KE_DNI = "2026-12-30";
 
-export const VERZE_OBSAHU = "1.1.1";
+export const VERZE_OBSAHU = "1.1.2";
 
 /** Datum, od kterého se použijí transparentnostní povinnosti (čl. 50). */
 export const DATUM_CL50 = "2026-08-02";
@@ -22,7 +22,7 @@ export const CZ_DOMENA = "https://ai-akt.sme-union.cz";
 export const EN_DOMENA = "https://aiactwithoutpanic.eu";
 
 /** Verze anglické edice (sdílené jádro = VERZE_OBSAHU). */
-export const EN_EDICE_VERZE = "0.3.1 beta";
+export const EN_EDICE_VERZE = "0.3.2 beta";
 
 export const DISCLAIMER_EN =
   "This tool provides general information only and is not legal advice. It covers the " +

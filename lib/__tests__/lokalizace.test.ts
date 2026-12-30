@@ -108,7 +108,7 @@ describe("úplnost anglického overlay (žádný tichý únik češtiny)", () =>
       expect(en.coUdelat.length, p.id).toBeGreaterThan(0);
       expect(en.pravniZaklad, p.id).toMatch(/Article|Annex|good practice/);
       expect(en.zdrojUrl, p.id).toContain("eur-lex.europa.eu");
-      expect(en.zdrojUrl, p.id).toContain("locale=en");
+      expect(en.zdrojUrl, p.id).toMatch(/locale=en|\/eng$/);
       if (p.mytus) expect(en.mytusDuvod, p.id).toBeTruthy();
       if (p.poznamka) expect(en.poznamka, p.id).toBeTruthy();
     }

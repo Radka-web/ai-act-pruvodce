@@ -23,8 +23,8 @@ const datumCz = (iso: string) => {
 
 const ZDROJE: { nazev: string; url: string; pozn: string }[] = [
   {
-    nazev: "Nařízení (EU) 2024/1689 (AI Act) - české znění, EUR-Lex",
-    url: "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32024R1689",
+    nazev: "Nařízení (EU) 2024/1689 (AI Act) - konsolidované české znění k 27. 7. 2026, EUR-Lex",
+    url: "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/ces",
     pozn: "Primární zdroj všech citací (čl. 4, 5, 50, 99, příloha III).",
   },
   {
@@ -33,8 +33,8 @@ const ZDROJE: { nazev: string; url: string; pozn: string }[] = [
     pozn: "Finální změna čl. 4, nové zákazy v čl. 5, přechodné pravidlo čl. 111 odst. 4 a odklad přílohy III na 2. 12. 2027 a přílohy I na 2. 8. 2028.",
   },
   {
-    nazev: "Evropská komise: finální pokyny k transparentnosti podle čl. 50 (20. 7. 2026)",
-    url: "https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems",
+    nazev: "Evropská komise: pokyny k transparentnosti podle čl. 50 (Úřední věstník C/2026/6005, 12. 11. 2026)",
+    url: "https://eur-lex.europa.eu/eli/C/2026/6005/oj",
     pozn: "Výklad označování syntetického obsahu, deep fakes, textů ve veřejném zájmu a informačních povinností.",
   },
   {
@@ -50,12 +50,12 @@ const ZDROJE: { nazev: string; url: string; pozn: string }[] = [
   {
     nazev: "ČTÚ - rozcestník k umělé inteligenci",
     url: "https://ctu.gov.cz/umela-inteligence",
-    pozn: "Podle návrhu českého zákona má být ČTÚ hlavním dozorovým orgánem a jednotným kontaktním místem.",
+    pozn: "Podle vládního návrhu zákona (sněmovní tisk 387) má být ČTÚ hlavním dozorovým orgánem a jednotným kontaktním místem.",
   },
   {
-    nazev: "Vláda ČR - rozcestník k umělé inteligenci",
-    url: "https://vlada.gov.cz/cz/evropske-zalezitosti/umela-inteligence/umela_inteligence/umela-inteligence-192765/",
-    pozn: "Oficiální české informace k AI Actu a národní strategii AI.",
+    nazev: "MPO - umělá inteligence",
+    url: "https://mpo.gov.cz/cz/podnikani/digitalni-ekonomika/umela-inteligence/",
+    pozn: "Informace Ministerstva průmyslu a obchodu, které je gestorem AI Actu v ČR.",
   },
 ];
 
@@ -129,8 +129,8 @@ export default function MetodikaPage() {
             podle přílohy III (např. nábor, skóring a vzdělávání).
           </li>
           <li>
-            <strong>2. 8. 2028</strong> - cílové datum schváleného odkladu pro
-            vysoce rizikové systémy vestavěné do výrobků (příloha I).
+            <strong>2. 8. 2028</strong> - pravidla pro vysoce rizikové
+            systémy vestavěné do výrobků (příloha I).
           </li>
         </ul>
         <p className="text-xs leading-relaxed text-slate-500 dark:text-slate-400">
@@ -143,13 +143,17 @@ export default function MetodikaPage() {
       <section className="space-y-2">
         <h2 className="text-lg font-bold">Kdo na AI Act dohlíží v ČR</h2>
         <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-          Český prováděcí zákon je zatím ve fázi návrhu (gestor Ministerstvo
-          průmyslu a obchodu). Počítá s Českým telekomunikačním úřadem (ČTÚ)
+          Český prováděcí zákon zatím neplatí. Vládní návrh (gestor Ministerstvo
+          průmyslu a obchodu) je od 17. 12. 2026 v Poslanecké sněmovně jako
+          sněmovní tisk 387 a čeká na první čtení. Počítá s Českým
+          telekomunikačním úřadem (ČTÚ)
           jako hlavním dozorovým orgánem a jednotným kontaktním místem, s ČNB
-          pro finanční sektor a s ÚOOÚ pro vybrané oblasti (mj. biometrika).
+          pro finanční sektor a s ÚOOÚ pro vysoce rizikové systémy podle čl. 74
+          odst. 8 nařízení (mj. vymáhání práva, správa hranic a justice).
           Dokud zákon nenabude účinnosti, není v ČR dokončen vnitrostátní
-          sankční mechanismus - správný postup je zavést povinnosti v klidu a
-          včas, ne panikařit.
+          sankční mechanismus. Povinnosti, které se už použijí (např. čl. 4, 5
+          a 50), ale platí přímo - správný postup je zavést je v klidu a včas,
+          ne panikařit.
         </p>
       </section>
 
@@ -207,6 +211,16 @@ export default function MetodikaPage() {
 
       <section className="space-y-1">
         <h2 className="text-lg font-bold">Historie změn</h2>
+        <p className="text-sm text-slate-700 dark:text-slate-300">
+          1.1.2 (30. 12. 2026) - zákazy podle čl. 5 odst. 1 písm. ba) a bb)
+          uvedeny jako platné od 2. 12. 2026, i v kartě k deep fakes; doplněno,
+          že přechodná lhůta pro čl. 50 odst. 2 téhož dne uplynula; pokyny
+          Komise k čl. 50 citovány podle Úředního věstníku (C/2026/6005); stav
+          českého zákona (sněmovní tisk 387); upřesněna poznámka ke strojním
+          zařízením a k biometrice; odkazy vedou na konsolidované znění
+          nařízení; právní stav ověřen k 30. 12. 2026. Logika vyhodnocení
+          beze změny.
+        </p>
         <p className="text-sm text-slate-700 dark:text-slate-300">
           1.1.1 (5. 9. 2026) - umístění oznámení AI původu podle pokynů Komise
           k čl. 50 (na začátku textu); právní stav znovu ověřen k 5. 9. 2026.

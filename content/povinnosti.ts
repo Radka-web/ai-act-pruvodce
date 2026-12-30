@@ -1,7 +1,7 @@
 import type { Polozka, Sektor } from "@/lib/types";
 
 const EURLEX_AIACT =
-  "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32024R1689";
+  "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/ces";
 const EURLEX_OMNIBUS =
   "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32026R1744";
 const EURLEX_GDPR =
@@ -91,8 +91,8 @@ export const POLOZKY: Polozka[] = [
       "a produktové texty pod tuto povinnost typicky nespadají. U běžných AI obrázků či grafiky (pokud nejde " +
       "o deep fake) viditelné označení zákon nevyžaduje - strojové značení výstupů je povinností výrobce nástroje.",
     coUdelat: [
-      "Publikujete-li AI texty o věcech veřejného zájmu (zpravodajství, osvěta): buď je viditelně označte, nebo zajistěte věcnou lidskou kontrolu + redakční odpovědnost (pouhá jazyková korektura podle finálních pokynů Komise nestačí).",
-      "Označení umístěte viditelně na začátek textu (např. k nadpisu nebo nad první odstavec), aby ho čtenář viděl nejpozději při prvním zobrazení; zmínka až na konci textu, jen v patičce webu nebo v podmínkách užití nestačí (čl. 50 odst. 5; pokyny Komise k čl. 50 z 20. 7. 2026, body 141 až 143).",
+      "Publikujete-li AI texty o věcech veřejného zájmu (zpravodajství, osvěta): buď je viditelně označte, nebo zajistěte věcnou lidskou kontrolu + redakční odpovědnost (pouhá jazyková korektura podle pokynů Komise k čl. 50, bod 135, nestačí).",
+      "Označení umístěte viditelně na začátek textu (např. k nadpisu nebo nad první odstavec), aby ho čtenář viděl nejpozději při prvním zobrazení (čl. 50 odst. 5). Pokyny Komise k čl. 50 (Úř. věst. C/2026/6005 z 12. 11. 2026, body 142 a 143) uvádějí začátek textu jako příklad a zmínku jen v podmínkách užití označují za nedostatečnou; na konec textu nebo patičku webu proto nespoléhejte.",
       "U běžného marketingu se povinnost typicky neuplatní; lidská kontrola před zveřejněním se přesto vyplatí kvůli kvalitě i odpovědnosti za obsah.",
       "Dobrovolné označování AI obsahu je slušnost k zákazníkům a buduje důvěru; EU k němu nabízí jednotné ikony (kodex z června 2026).",
     ],
@@ -113,8 +113,9 @@ export const POLOZKY: Polozka[] = [
       "Ke každému takovému obsahu připojte viditelnou informaci (text vám vygenerujeme).",
       "Zvažte i strojové značení / EU ikony podle kodexu k označování AI obsahu.",
       "U obsahu se skutečnými osobami prověřte osobnostní práva, GDPR i autorská práva (vhodný právní titul - typicky souhlas) a účel použití.",
+      "POZOR na zákaz: od 2. 12. 2026 je zakázané používat AI k vytvoření nebo úpravě realistického intimního obsahu identifikovatelné osoby bez jejího výslovného souhlasu a materiálu zachycujícího sexuální zneužívání dětí (čl. 5 odst. 1 písm. ba) a bb)). Zákazy podle jiných předpisů tím nejsou dotčeny. Označení na zákazu nic nemění.",
     ],
-    pravniZaklad: "čl. 50 odst. 4 první pododstavec nařízení (EU) 2024/1689",
+    pravniZaklad: "čl. 50 odst. 4 první pododstavec nařízení (EU) 2024/1689; související zákaz: čl. 5 odst. 1 písm. ba) a bb)",
     zdrojUrl: EURLEX_AIACT,
     platiOd: "2026-08-02",
     typ: "povinnost",
@@ -133,8 +134,9 @@ export const POLOZKY: Polozka[] = [
       "Proveďte GDPR posouzení: biometrické údaje zpracovávané za účelem jedinečné identifikace osoby jsou zvláštní kategorií údajů - prověřte právní titul a případnou DPIA.",
       "POZOR: biometrická kategorizace odvozující rasu, politické názory, náboženství či sexuální orientaci je zakázaná (čl. 5 odst. 1 písm. g)).",
       "Zvažte, zda přínos systému stojí za compliance náklady - často existuje jednodušší cesta.",
+      "Nezakázané systémy rozpoznávání emocí a biometrické kategorizace podle citlivých znaků zpravidla patří mezi vysoce rizikové (příloha III bod 1 písm. b) a c), výjimka čl. 6 odst. 3); tato pravidla se použijí od 2. 12. 2027. Zákazy podle čl. 5 platí už teď.",
     ],
-    pravniZaklad: "čl. 50 odst. 3 nařízení (EU) 2024/1689",
+    pravniZaklad: "čl. 50 odst. 3 nařízení (EU) 2024/1689; související: příloha III bod 1 písm. b) a c)",
     zdrojUrl: EURLEX_AIACT,
     platiOd: "2026-08-02",
     typ: "povinnost",
@@ -247,11 +249,11 @@ export const POLOZKY: Polozka[] = [
       "POZOR: tento průvodce NENÍ úplným posouzením povinností poskytovatele - pokrývá jen vybrané transparentnostní povinnosti. Před uvedením AI systému na trh nebo do provozu je nutné samostatné posouzení podle čl. 16–25; u obecného modelu AI (GPAI) před uvedením na trh také podle čl. 51–55.",
       "Ověřte klasifikaci svého produktu: běžný systém × generativní AI × obecný model AI (GPAI) × vysoce rizikový (příloha III + čl. 6 odst. 3).",
       "Zaveďte strojové značení výstupů (watermarking) - vodítkem je kodex EU k označování AI obsahu z června 2026.",
-      "U systémů, které vytvářejí syntetický obsah a byly uvedeny na trh před 2. 8. 2026, dokončete soulad s čl. 50 odst. 2 nejpozději do 2. 12. 2026.",
+      "Jste-li poskytovatelem systému, který vytváří syntetický obsah a byl uveden na trh před 2. 8. 2026: přechodná lhůta pro soulad s čl. 50 odst. 2 uplynula 2. 12. 2026. Pokud strojové značení chybí a nevztahuje se na vás výjimka z čl. 50 odst. 2, doplňte ho bez odkladu. U cizích nástrojů je značení povinností jejich poskytovatele.",
       "Jako poskytovatel si dopřejte odbornou konzultaci - rádi pomůžeme.",
     ],
     poznamka:
-      "Zvláštní povinnosti mají i dovozci a distributoři AI systémů (čl. 23–24) a subjekt, který cizí systém přeznačí nebo podstatně změní, se může stát poskytovatelem (čl. 25). Přechodný termín 2. 12. 2026 pro starší systémy stanoví čl. 111 odst. 4 ve znění nařízení (EU) 2026/1744.",
+      "Zvláštní povinnosti mají i dovozci a distributoři AI systémů (čl. 23–24) a subjekt, který cizí systém přeznačí nebo podstatně změní, se může stát poskytovatelem (čl. 25). Přechodnou lhůtu do 2. 12. 2026 pro starší systémy stanovil čl. 111 odst. 4 ve znění nařízení (EU) 2026/1744.",
     pravniZaklad: "čl. 50 odst. 1 a 2 nařízení (EU) 2024/1689; kontext čl. 16–25 a 51–55",
     zdrojUrl: EURLEX_AIACT,
     platiOd: "2026-08-02",
@@ -260,7 +262,7 @@ export const POLOZKY: Polozka[] = [
   },
   {
     id: "mytus-pokuty",
-    nazev: "„Od srpna vám hrozí likvidační pokuta“",
+    nazev: "„Hrozí vám likvidační pokuta“",
     shrnuti: "Prodejní strašák - realita je klidnější.",
     coUdelat: ["Zaveďte v klidu základní kroky z tohoto reportu - to je celé."],
     pravniZaklad: "čl. 99 odst. 4 a 6 nařízení (EU) 2024/1689",
@@ -272,7 +274,7 @@ export const POLOZKY: Polozka[] = [
       kdyz: (a) => a.pouzivaAI,
       duvod:
         "Stropy pokut jsou vysoké (u transparentnosti až 15 mil. € / 3 % obratu), ale pro malé a střední podniky se ze zákona použije NIŽŠÍ z obou hodnot a orgány mají výslovně zohledňovat zájmy MSP (čl. 99 odst. 1 a 6). " +
-        "Navíc český zákon, který určí, kdo a jak bude pokuty v ČR ukládat, je zatím jen návrh - počítá s dozorem ČTÚ a s výzvou k nápravě před sankcí u méně závažných porušení. Nejlepší prevencí je klidný a včasný postup podle tohoto reportu.",
+        "Navíc český zákon, který určí, kdo a jak bude pokuty v ČR ukládat, je zatím jen návrh (od 17. 12. 2026 v Poslanecké sněmovně jako sněmovní tisk 387) - počítá s dozorem ČTÚ a umožňuje úřadu u méně závažných porušení nejdřív upozornit a dát lhůtu k nápravě. Povinnosti, které se už použijí, ale platí přímo i bez něj. Nejlepší prevencí je klidný a včasný postup podle tohoto reportu.",
     },
   },
   {
@@ -302,7 +304,7 @@ export const POZNAMKY_SEKTOR: Record<Sektor, string> = {
   eshop:
     "E-shop: nejčastější povinnosti jsou chatbot (musí se hlásit jako AI) a AI obsah. Doporučovací systémy a personalizace jsou v pořádku - hranicí jsou manipulativní praktiky zneužívající zranitelnosti (čl. 5).",
   vyroba:
-    "Výroba: AI v bezpečnostních komponentách strojů spadá pod přílohu I (po odkladu od 8/2028) a řeší ji primárně výrobce stroje. Kancelářská a provozní AI má jen základní pravidla z tohoto reportu.",
+    "Výroba: AI v bezpečnostních komponentách strojů řeší primárně výrobce stroje. Strojní zařízení jsou po novele (EU) 2026/1744 v příloze I oddílu B: na vysoce rizikovou AI v nich se z AI Actu použije v zásadě jen čl. 6 odst. 1, čl. 60a a čl. 102 až 112 (čl. 2 odst. 2). Požadavky na ni má Komise doplnit do nařízení o strojních zařízeních (EU) 2023/1230 tak, aby se začaly uplatňovat do 2. 8. 2028. Kancelářská a provozní AI má jen základní pravidla z tohoto reportu.",
   sluzby:
     "Služby a poradenství: prakticky vás potká hlavně transparentnost u chatbotů a publikovaného obsahu (čl. 50) a AI gramotnost týmu (čl. 4). Klientům se vyplatí říkat, kde AI používáte - buduje to důvěru.",
   jine: "",

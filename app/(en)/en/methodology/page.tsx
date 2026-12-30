@@ -19,8 +19,8 @@ export const metadata: Metadata = {
 
 const ZDROJE: { nazev: string; url: string; pozn: string }[] = [
   {
-    nazev: "Regulation (EU) 2024/1689 (the AI Act) - English text, EUR-Lex",
-    url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=en",
+    nazev: "Regulation (EU) 2024/1689 (the AI Act) - consolidated English text as of 27 July 2026, EUR-Lex",
+    url: "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
     pozn: "The primary source of every citation (Articles 4, 5, 50, 99, Annex III).",
   },
   {
@@ -44,8 +44,8 @@ const ZDROJE: { nazev: string; url: string; pozn: string }[] = [
     pozn: "Final changes to Article 4, new Article 5 prohibitions, the Article 111(4) transition and the high-risk delays.",
   },
   {
-    nazev: "European Commission: final Article 50 transparency guidelines (20 July 2026)",
-    url: "https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems",
+    nazev: "European Commission: Article 50 transparency guidelines (OJ C/2026/6005, 12 November 2026)",
+    url: "https://eur-lex.europa.eu/eli/C/2026/6005/oj",
     pozn: "Guidance on synthetic-content marking, deep fakes, public-interest texts and disclosure duties.",
   },
   {
@@ -223,8 +223,8 @@ export default function MethodologyPage() {
             further requirements.
           </li>
           <li>
-            It does not actively assess the new prohibitions applying from
-            2 December 2026 to intimate content made without the depicted
+            It does not actively assess the new prohibitions that have applied
+            since 2 December 2026 to intimate content made without the depicted
             person&apos;s explicit consent and to material depicting child sexual
             abuse. Consult the full amended Article 5 for those cases.
           </li>
@@ -238,6 +238,16 @@ export default function MethodologyPage() {
 
       <section className="space-y-1">
         <h2 className="text-lg font-bold">Changelog</h2>
+        <p className="text-sm text-slate-700 dark:text-slate-300">
+          0.3.2 beta (30 December 2026) - prohibitions in Article 5(1)(ba) and
+          (bb) shown as applicable since 2 December 2026, including in the
+          deep-fake card; the Article 50(2) transition period shown as expired
+          on the same date; Commission Article 50 guidelines cited from the
+          Official Journal (C/2026/6005); notes on machinery and biometrics
+          made more precise; links point to the consolidated text of the
+          Regulation; legal status re-verified as of 30 December 2026.
+          Assessment logic unchanged. Shared assessment core 1.1.2.
+        </p>
         <p className="text-sm text-slate-700 dark:text-slate-300">
           0.3.1 beta (5 September 2026) - placement of the AI-origin notice
           under the Commission Article 50 guidelines (at the start of the

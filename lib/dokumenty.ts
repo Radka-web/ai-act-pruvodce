@@ -410,8 +410,8 @@ export function oznameniCl50(a: Answers, locale: Locale = "cs"): Dokument {
       {
         typ: "p",
         text: cs
-          ? "Oznámení umístěte na začátek textu nebo příspěvku (např. k nadpisu nebo nad první odstavec), aby ho čtenář viděl nejpozději při prvním zobrazení; zmínka až na konci textu, jen v patičce webu nebo v podmínkách užití nestačí (čl. 50 odst. 5; pokyny Komise k čl. 50 z 20. 7. 2026, body 141 až 143)."
-          : "Place the notice at the start of the text or post (for example next to the headline or above the first paragraph) so that readers see it no later than their first exposure; a mention only at the end of the text, in the website footer or in the terms of use is not enough (Article 50(5); Commission guidelines on Article 50 of 20 July 2026, points 141 to 143).",
+          ? "Oznámení umístěte na začátek textu nebo příspěvku (např. k nadpisu nebo nad první odstavec), aby ho čtenář viděl nejpozději při prvním zobrazení (čl. 50 odst. 5). Pokyny Komise k čl. 50 (Úř. věst. C/2026/6005 z 12. 11. 2026, body 142 a 143) uvádějí začátek textu jako příklad a zmínku jen v podmínkách užití označují za nedostatečnou; na konec textu nebo patičku webu proto nespoléhejte."
+          : "Place the notice at the start of the text or post (for example next to the headline or above the first paragraph) so that readers see it no later than their first exposure (Article 50(5)). The Commission guidelines on Article 50 (OJ C/2026/6005 of 12 November 2026, points 142 and 143) give the start of the text as an example and treat a mention only in the terms of use as insufficient, so do not rely on the end of the text or the website footer.",
       }
     );
   }

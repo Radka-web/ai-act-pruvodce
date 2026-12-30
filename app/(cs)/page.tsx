@@ -77,7 +77,7 @@ export default function Home() {
 
       <section className="mt-14 rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
         <h2 className="text-lg font-bold">
-          Co právě platí (stav k 5. 9. 2026)
+          Co právě platí (stav k 30. 12. 2026)
         </h2>
         <ul className="mt-3 space-y-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
           <li>
@@ -90,7 +90,7 @@ export default function Home() {
             s chatbotem, a označovat se musí deep fakes a některé AI texty.
           </li>
           <li>
-            <strong>Od 2. 12. 2026:</strong> přibudou dva úzce vymezené zákazy
+            <strong>Platí od 2. 12. 2026:</strong> dva úzce vymezené zákazy
             týkající se intimního obsahu bez výslovného souhlasu zobrazené
             osoby a materiálů zachycujících sexuální zneužívání dětí.
           </li>

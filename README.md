@@ -9,7 +9,7 @@ Provozuje Unie malých a středních podniků ČR, z.s. Použití je zdarma.
 
 ## Právní stav
 
-Obsah odpovídá právnímu stavu k 5. 9. 2026 (verze obsahu 1.1.1, anglická edice 0.3.1 beta). Průvodce je orientační pomůcka a nenahrazuje právní radu.
+Obsah odpovídá právnímu stavu k 30. 12. 2026 (verze obsahu 1.1.2, anglická edice 0.3.2 beta). Průvodce je orientační pomůcka a nenahrazuje právní radu.
 
 ## Jak to funguje
 

@@ -73,7 +73,7 @@ export default function HomeEn() {
 
       <section className="mt-14 rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
         <h2 className="text-lg font-bold">
-          What applies now (status: 5 September 2026)
+          What applies now (status: 30 December 2026)
         </h2>
         <ul className="mt-3 space-y-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
           <li>
@@ -82,14 +82,15 @@ export default function HomeEn() {
             support the AI literacy of people using AI on their behalf.
           </li>
           <li>
-            <strong>Applies since 2 August 2026:</strong> people must be able to tell
+            <strong>Has applied since 2 August 2026:</strong> people must be able to tell
             when they are talking to a chatbot, and deep fakes and certain AI
             texts must be labelled.
           </li>
           <li>
-            <strong>From 2 December 2026:</strong> two narrowly defined
-            prohibitions apply to intimate content made without the depicted
-            person&apos;s explicit consent and to material depicting child sexual
+            <strong>Has applied since 2 December 2026:</strong>{" "}
+            two narrowly defined
+            prohibitions cover intimate content made without the depicted
+            person&apos;s explicit consent and material depicting child sexual
             abuse.
           </li>
           <li>
