@@ -1,0 +1,322 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "out",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "0"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ai-akt.sme-union.cz"
+        }
+      ],
+      "destination": "/cs"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/en"
+    },
+    {
+      "source": "/guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/en/guide"
+    },
+    {
+      "source": "/methodology",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/en/methodology"
+    },
+    {
+      "source": "/privacy",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/en/privacy"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/sitemap-en.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/robots-en.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "ai-akt.sme-union.cz"
+        }
+      ],
+      "destination": "/sitemap-cs.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "ai-akt.sme-union.cz"
+        }
+      ],
+      "destination": "/robots-cs.txt"
+    },
+    {
+      "source": "/index.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "ai-akt.sme-union.cz"
+        }
+      ],
+      "destination": "/cs.txt"
+    },
+    {
+      "source": "/index.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/en.txt"
+    },
+    {
+      "source": "/guide.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/en/guide.txt"
+    },
+    {
+      "source": "/methodology.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/en/methodology.txt"
+    },
+    {
+      "source": "/privacy.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/en/privacy.txt"
+    },
+    {
+      "source": "/:soubor(__next\\..*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/en/:soubor"
+    },
+    {
+      "source": "/guide/:soubor(__next\\..*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/en/guide/:soubor"
+    },
+    {
+      "source": "/methodology/:soubor(__next\\..*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/en/methodology/:soubor"
+    },
+    {
+      "source": "/privacy/:soubor(__next\\..*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/en/privacy/:soubor"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:cesta(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "https://aiactwithoutpanic.eu/:cesta",
+      "permanent": true
+    },
+    {
+      "source": "/en",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/guide",
+      "permanent": true
+    },
+    {
+      "source": "/en/methodology",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/methodology",
+      "permanent": true
+    },
+    {
+      "source": "/en/privacy",
+      "has": [
+        {
+          "type": "host",
+          "value": "aiactwithoutpanic.eu"
+        }
+      ],
+      "destination": "/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/en",
+      "has": [
+        {
+          "type": "host",
+          "value": "ai-akt.sme-union.cz"
+        }
+      ],
+      "destination": "https://aiactwithoutpanic.eu/",
+      "permanent": true
+    },
+    {
+      "source": "/en/guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "ai-akt.sme-union.cz"
+        }
+      ],
+      "destination": "https://aiactwithoutpanic.eu/guide",
+      "permanent": true
+    },
+    {
+      "source": "/en/methodology",
+      "has": [
+        {
+          "type": "host",
+          "value": "ai-akt.sme-union.cz"
+        }
+      ],
+      "destination": "https://aiactwithoutpanic.eu/methodology",
+      "permanent": true
+    },
+    {
+      "source": "/en/privacy",
+      "has": [
+        {
+          "type": "host",
+          "value": "ai-akt.sme-union.cz"
+        }
+      ],
+      "destination": "https://aiactwithoutpanic.eu/privacy",
+      "permanent": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect width="1200" height="18" fill="#fbbf24"/>
+  <circle cx="1060" cy="120" r="190" fill="#1e293b"/>
+  <circle cx="1100" cy="560" r="250" fill="#111c31"/>
+  <text x="86" y="128" fill="#fbbf24" font-family="Arial, sans-serif" font-size="28" font-weight="700">EU AI ACT PRO MALÉ FIRMY</text>
+  <text x="80" y="264" fill="#ffffff" font-family="Arial, sans-serif" font-size="76" font-weight="700">AI Act bez paniky</text>
+  <text x="84" y="340" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="35">Praktický průvodce za 5 minut</text>
+  <rect x="82" y="403" width="760" height="2" fill="#475569"/>
+  <text x="84" y="468" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="27">S právními zdroji a editovatelnými šablonami</text>
+  <text x="84" y="555" fill="#fbbf24" font-family="Arial, sans-serif" font-size="25" font-weight="700">UNIE MALÝCH A STŘEDNÍCH PODNIKŮ ČR</text>
+</svg>

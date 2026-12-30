@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/*
+ * Řízený dark mode: `dark:` utility platí JEN na obrazovce se systémovou
+ * preferencí tmavého režimu. Tisk tak zůstává vždy světlý (černá na bílé),
+ * bez plošných !important přebíjení.
+ */
+@custom-variant dark (@media screen and (prefers-color-scheme: dark));
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  color-scheme: light dark;
+}
+
+/*
+ * Barvy plátna i povrchů nastavují výhradně utility s dark: variantami
+ * přímo v komponentách (bg-white dark:bg-slate-900 apod.) - žádné dědění
+ * světlého textu na bílém povrchu.
+ */
+body {
+  font-family: var(--font-geist-sans), system-ui, Arial, sans-serif;
+}
+
+/*
+ * Viditelný klávesnicový fokus v obou režimech. Utility
+ * focus-visible:outline-* na konkrétních prvcích mají přednost
+ * (vyšší specificita třídy).
+ */
+:focus-visible {
+  outline: 2px solid var(--color-slate-800);
+  outline-offset: 2px;
+}
+
+@media screen and (prefers-color-scheme: dark) {
+  :focus-visible {
+    outline-color: var(--color-slate-200);
+  }
+}
+
+@media print {
+  @page {
+    margin: 1.5cm;
+  }
+  :root {
+    color-scheme: light;
+  }
+  body {
+    background: #fff;
+    color: #000;
+  }
+}
